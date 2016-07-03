@@ -1,5 +1,6 @@
 ### Temp   
 Synopsis:   
 Enemy types: Soldier, Tank   
-Duration: 120 seconds   
+Boss:   
+Duration: 300 seconds   
 Difficulty: Easy
