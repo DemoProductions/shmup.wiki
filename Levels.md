@@ -1,15 +1,5 @@
-1.
-
-2.
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-8.
+### Temp   
+Synopsis:   
+Enemy types: Soldier, Tank   
+Duration: 120 seconds   
+Difficulty: Easy
