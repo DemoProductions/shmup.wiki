@@ -1,0 +1,7 @@
+Player movement is limited to the main camera   
+
+Side scrolling - moving from left to right   
+
+WASD to move   
+J to fire current weapon
+
