@@ -1,3 +1,5 @@
+These enemies will start off easier at lower levels and get progressively harder
+
 Soldier   
 Speed: Balanced   
 Health: Low   
