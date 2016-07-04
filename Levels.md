@@ -2,7 +2,7 @@
 Randomly generated map progression on each play through   
 
 Map types:
-* Enemy (easy, normal, hard)
+* Enemy
 * Side quest, asteroid
 
 Shop after each level
