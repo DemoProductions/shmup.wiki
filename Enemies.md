@@ -1,30 +1,30 @@
-Soldier
-Speed: Balanced
-Health: Low
-Defense: Low
-Attack: Low
-Size: Medium
-Weapon: Shoots linear and single projectiles
+Soldier   
+Speed: Balanced   
+Health: Low   
+Defense: Low   
+Attack: Low   
+Size: Medium   
+Weapon: Shoots linear and single projectiles   
 
-Fighter
-Speed: Balanced
-Health: Medium
-Attack: Medium
-Size: Medium
-Weapon: Shoots linear and single projectiles, or linear and double projectiles
+Fighter   
+Speed: Balanced   
+Health: Medium   
+Attack: Medium   
+Size: Medium   
+Weapon: Shoots linear and single projectiles, or linear and double projectiles   
 
-Tank
-Speed: Slow
-Health: High
-Attack: High
-Size: Large
-Weapon: Shoots missiles or tracking missiles
-
-Sniper
-Speed: Slow
-Health: Low
+Tank   
+Speed: Slow   
+Health: High   
 Attack: High   
-Size: Small   
+Size: Large   
+Weapon: Shoots missiles or tracking missiles   
+
+Sniper   
+Speed: Slow   
+Health: Low   
+Attack: High     
+Size: Small     
 Weapon: Fast and linear single projectiles   
 
 Bomb   
