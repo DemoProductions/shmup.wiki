@@ -1,5 +1,5 @@
 8 levels   
-Randomly generated map progress on each play through   
+Randomly generated map progression on each play through   
 
 Map types:
 * Enemy easy (Possible in levels 1-2)
