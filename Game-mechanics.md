@@ -7,3 +7,5 @@ J to fire current weapon
 
 Restart from the beginning upon death. Meta-progression
 
+Randomly generated level map on each player through
+
