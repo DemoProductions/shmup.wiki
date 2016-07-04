@@ -4,7 +4,7 @@ Health: 300
 Defense: Low   
 Attack: Low   
 Size: Medium   
-Patterns   
+Patterns
 * Moves side to side. Stops to attack for 5 seconds on each side   
 * Moves to middle of map and shoots outwards in all directions, easy to dodge. 10 seconds   
 
